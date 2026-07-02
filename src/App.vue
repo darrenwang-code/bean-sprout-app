@@ -127,7 +127,6 @@ const items = ref([
   { name: '豆芽', price: 15, type: 'weight', unitLabel: '斤' },
   { name: '黃豆芽', price: 30, type: 'weight', unitLabel: '斤' },
   { name: '銀芽', price: 120, type: 'weight', unitLabel: '斤' },
-  { name: '韭菜零賣', price: 40, type: 'weight', unitLabel: '斤' },
   { name: '韭菜', price: 100, type: 'bundle', unitLabel: '把' }
 ])
 
