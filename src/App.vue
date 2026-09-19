@@ -86,7 +86,8 @@ import { ref, computed, onMounted } from 'vue'
 
 // ==========================================
 // 🔴 您的 Google Apps Script 網址保持原樣
-const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwP_8eEHSzmM-i8ERUSYQyZhraPv4rKFuHgXowAdl2zzveqgTItOeVWWTWG8BopZlZ1iA/exec'
+const GOOGLE_SCRIPT_URL =
+  'https://script.google.com/macros/s/AKfycbwP_8eEHSzmM-i8ERUSYQyZhraPv4rKFuHgXowAdl2zzveqgTItOeVWWTWG8BopZlZ1iA/exec'
 // ==========================================
 
 const today = new Date().toISOString().split('T')[0]
